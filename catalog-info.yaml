@@ -1,0 +1,23 @@
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: demo-api
+  description: Demo REST API with authentication endpoints
+  tags:
+    - rest
+    - authentication
+    - demo
+  links:
+    - url: https://api.example.com
+      title: Production API
+      icon: web
+    - url: https://api.example.com/docs
+      title: API Documentation
+      icon: docs
+spec:
+  type: openapi
+  lifecycle: production
+  owner: backend-team
+  system: demo-system
+  definition:
+    $text: ./openapi.yaml
